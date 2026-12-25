@@ -89,7 +89,7 @@ Read the [contributing guide](https://github.com/aayush-plays/.github/blob/main/
 This part is for maintainers.
 
 1. Raise `versionCode` and `versionName` in `android/AndroidManifest.xml`, and merge that to `main`.
-2. Tag the commit with the same version: `git tag v1.2 && git push origin v1.2`.
+2. Tag the commit with the same version: `git tag v1.1 && git push origin v1.1`.
 
 GitHub Actions then builds the signed APK and adds it to a new release. The web version updates on every push to `main`.
 

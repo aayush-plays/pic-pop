@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="theme-color" content="#ff8fcf">
+  <title>Pic Pop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div id="app">
+    <div id="bg-bubbles" aria-hidden="true"></div>
+
+    <section id="screen-menu" class="screen">
+      <h1 class="logo"><span class="l1">Pic</span><span class="l2">Pop!</span></h1>
+      <canvas id="menu-art" width="300" height="150" aria-hidden="true"></canvas>
+      <p class="tagline">Rebuild the pictures. Pop them all!</p>
+      <div class="menu-buttons">
+        <button id="btn-levels" class="btn big">Levels <small id="menu-stars"></small></button>
+        <button id="btn-endless" class="btn big alt">Endless <small id="menu-best"></small></button>
+      </div>
+      <div class="row">
+        <button id="btn-help" class="btn small">How to play</button>
+        <button id="btn-sound" class="btn small"></button>
+      </div>
+    </section>
+
+    <section id="screen-levels" class="screen hidden">
+      <header class="bar">
+        <button id="lv-back" class="btn small" aria-label="Back to menu">‹ Back</button>
+        <h2>Levels</h2>
+        <span id="lv-stars" class="pill"></span>
+      </header>
+      <div id="level-grid"></div>
+    </section>
+
+    <section id="screen-game" class="screen hidden">
+      <header class="hud">
+        <button id="g-menu" class="btn icon" aria-label="Back">‹</button>
+        <div class="hud-mid">
+          <div id="hud-title"></div>
+          <div id="hud-sub"></div>
+        </div>
+        <div id="hud-pill" class="hud-pill">
+          <canvas id="hud-next" width="64" height="64" aria-hidden="true"></canvas>
+          <div><div id="hud-num">0</div><div id="hud-label">moves</div></div>
+        </div>
+      </header>
+      <div id="board-wrap">
+        <canvas id="board" aria-label="Puzzle board. Arrow keys move, Enter picks or swaps, Enter twice spins."></canvas>
+        <div id="tip" class="tip hidden"></div>
+        <div id="toast" class="toast hidden"></div>
+      </div>
+      <footer class="toolbar">
+        <button id="g-hint" class="btn tool">Hint <b id="hint-count"></b></button>
+        <button id="g-undo" class="btn tool">Undo</button>
+        <button id="g-restart" class="btn tool">Restart</button>
+        <button id="g-sound" class="btn tool icon" aria-label="Sound"></button>
+      </footer>
+    </section>
+
+    <div id="overlay" class="overlay hidden" role="dialog" aria-modal="true">
+      <div id="overlay-card" class="card"></div>
+    </div>
+  </div>
+
+  <script src="src/rules.js"></script>
+  <script src="src/pictures.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/main.js"></script>
+</body>
+</html>

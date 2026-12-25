@@ -1,0 +1,8 @@
+.DS_Store
+node_modules/
+android/build/
+*.apk
+*.idsig
+# Signing key: losing or leaking it breaks updates for every player.
+*.keystore
+*.jks

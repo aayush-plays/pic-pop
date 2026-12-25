@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <color name="icon_bg">#FF8FCF</color>
+    <color name="splash">#FF8FCF</color>
     <style name="Game" parent="@android:style/Theme.Material.Light.NoActionBar">
-        <item name="android:windowBackground">@color/icon_bg</item>
+        <item name="android:windowBackground">@color/splash</item>
     </style>
 </resources>

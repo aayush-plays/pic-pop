@@ -1,9 +1,48 @@
+<p align="center">
+  <a href="https://aayush-plays.github.io/pic-pop/"><img src="docs/banner.png" alt="Pic Pop: rebuild the pictures, pop them all" width="100%"></a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/aayush-plays/pic-pop/releases/latest"><img src="https://img.shields.io/github/v/release/aayush-plays/pic-pop?label=release&color=ff4fa3" alt="Latest release"></a>
+  <a href="https://github.com/aayush-plays/pic-pop/actions/workflows/web.yml"><img src="https://github.com/aayush-plays/pic-pop/actions/workflows/web.yml/badge.svg?branch=main" alt="Web build status"></a>
+  <a href="https://github.com/aayush-plays/pic-pop/actions/workflows/android.yml"><img src="https://github.com/aayush-plays/pic-pop/actions/workflows/android.yml/badge.svg?branch=main" alt="Android build status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/aayush-plays/pic-pop?color=5aa9ff" alt="MIT license"></a>
+</p>
+
+<h3 align="center">
+  <a href="https://aayush-plays.github.io/pic-pop/">Play in your browser</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/aayush-plays/pic-pop/releases/latest/download/pic-pop.apk">Download for Android</a>
+</h3>
+
 # Pic Pop
 
-A picture puzzle game for the browser and Android. Swap and spin tiles to rebuild each picture, then watch it pop. It has 40 levels and an endless mode, and it works offline.
+A picture puzzle game for the browser and Android. Swap and spin tiles to rebuild each picture, then watch it pop.
 
-- **Play in the browser:** https://aayush-plays.github.io/pic-pop/
-- **Get the Android app:** download the APK from [Releases](https://github.com/aayush-plays/pic-pop/releases) (Android 8.0 or later)
+<img src="docs/play.gif" alt="A level being solved: tiles are dragged into place and finished pictures pop" width="280" align="right">
+
+- **40 levels** that add spinning tiles, look-alike pictures and ice as you go
+- **Endless mode**, where new pictures keep dropping until the board is full
+- **27 pictures**, all drawn in code
+- **Works offline**, with no ads, accounts or tracking
+- **Touch, mouse or keyboard**
+
+### How to play
+
+- **Drag** a tile onto another to swap them.
+- **Tap a tile twice** to spin it.
+- **Finish a picture** and it pops. The white frame corners show where each tile goes.
+- **Save moves** to earn more stars.
+
+The Android app needs Android 8.0 or later. Android asks you to allow installs from your browser the first time.
+
+<br clear="right">
+
+## Screenshots
+
+| Menu | Frozen tiles | Endless mode | Level complete |
+|:---:|:---:|:---:|:---:|
+| <img src="docs/menu.png" alt="Main menu" width="200"> | <img src="docs/ice.png" alt="Level 26 with frozen tiles" width="200"> | <img src="docs/endless.png" alt="A picture popping in endless mode" width="200"> | <img src="docs/win.png" alt="Three stars after a perfect level" width="200"> |
 
 ## Run it locally
 
@@ -39,6 +78,7 @@ The first build creates your own signing key. Android refuses to install your bu
 | `src/audio.js` | Sound effects, made with Web Audio |
 | `src/main.js` | Screens, input, animation and saved progress |
 | `android/` | A small Android app that shows the same web game |
+| `docs/` | Images for this page |
 
 ## Contribute
 
@@ -49,7 +89,7 @@ Read the [contributing guide](https://github.com/aayush-plays/.github/blob/main/
 This part is for maintainers.
 
 1. Raise `versionCode` and `versionName` in `android/AndroidManifest.xml`, and merge that to `main`.
-2. Tag the commit with the same version: `git tag v1.1 && git push origin v1.1`.
+2. Tag the commit with the same version: `git tag v1.2 && git push origin v1.2`.
 
 GitHub Actions then builds the signed APK and adds it to a new release. The web version updates on every push to `main`.
 

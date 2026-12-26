@@ -9,7 +9,7 @@
     const at = root.location;
     if (counted || !at || at.hostname !== 'opengamehub.github.io') return;
     counted = true;
-    root.fetch('https://abacus.jasoncameron.dev/hit/opengamehub/' + at.pathname.split('/')[1],
-      { credentials: 'omit', referrerPolicy: 'no-referrer' }).catch(() => { /* offline or blocked: play on */ });
+    root.fetch('https://opengamehub.goatcounter.com/count?p=/' + at.pathname.split('/')[1] + '&rnd=' + Math.random(),
+      { mode: 'no-cors', credentials: 'omit', referrerPolicy: 'no-referrer' }).catch(() => { /* offline or blocked: play on */ });
   };
 })(typeof window !== 'undefined' ? window : globalThis);

@@ -15,8 +15,9 @@ function play(hostname, pathname, times) {
 }
 
 test('the live site counts one play per page load, under the game folder', () => {
-  assert.deepStrictEqual(play('opengamehub.github.io', '/pic-pop/', 3),
-    ['https://abacus.jasoncameron.dev/hit/opengamehub/pic-pop']);
+  const urls = play('opengamehub.github.io', '/pic-pop/', 3);
+  assert.strictEqual(urls.length, 1);
+  assert.match(urls[0], /^https:\/\/opengamehub\.goatcounter\.com\/count\?p=\/pic-pop&rnd=/);
 });
 
 test('the APK, local copies and forks count nothing', () => {

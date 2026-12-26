@@ -85,6 +85,10 @@ The first build creates your own signing key. Android refuses to install your bu
 
 Read the [contributing guide](https://github.com/opengamehub/.github/blob/main/CONTRIBUTING.md). If you use an AI coding agent, it will find its instructions in `AGENTS.md`.
 
+## Support
+
+The game is free, with no ads. If you enjoy it, [buy me a chiya on Patreon](https://www.patreon.com/cw/AayushKalikote) 🍵 (that's Nepali milk tea).
+
 ## Release a new version
 
 This part is for maintainers.

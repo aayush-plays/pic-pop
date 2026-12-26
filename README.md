@@ -3,6 +3,8 @@
 </p>
 
 <p align="center">
+  <a href="https://opengamehub.github.io/pic-pop/"><img src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fabacus.jasoncameron.dev%2Fget%2Fopengamehub%2Fpic-pop&query=%24.value&label=plays&color=8b5cf6" alt="Browser plays"></a>
+  <a href="https://github.com/opengamehub/pic-pop/releases"><img src="https://img.shields.io/github/downloads/opengamehub/pic-pop/total?label=APK%20downloads&color=2ea44f" alt="APK downloads"></a>
   <a href="https://github.com/opengamehub/pic-pop/releases/latest"><img src="https://img.shields.io/github/v/release/opengamehub/pic-pop?label=release&color=ff4fa3" alt="Latest release"></a>
   <a href="https://github.com/opengamehub/pic-pop/actions/workflows/web.yml"><img src="https://github.com/opengamehub/pic-pop/actions/workflows/web.yml/badge.svg?branch=main" alt="Web build status"></a>
   <a href="https://github.com/opengamehub/pic-pop/actions/workflows/android.yml"><img src="https://github.com/opengamehub/pic-pop/actions/workflows/android.yml/badge.svg?branch=main" alt="Android build status"></a>
@@ -24,7 +26,7 @@ A picture puzzle game for the browser and Android. Swap and spin tiles to rebuil
 - **40 levels** that add spinning tiles, look-alike pictures and ice as you go
 - **Endless mode**, where new pictures keep dropping until the board is full
 - **27 pictures**, all drawn in code
-- **Works offline**, with no ads, accounts or tracking
+- **Works offline**, with no ads or accounts. The browser version adds one to the public play count above; the app sends nothing
 - **Touch, mouse or keyboard**
 
 ### How to play
@@ -76,6 +78,7 @@ The first build creates your own signing key. Android refuses to install your bu
 | `src/rules.js` | Game rules and levels, with no drawing or input |
 | `src/pictures.js` | Every picture, drawn in code |
 | `src/audio.js` | Sound effects, made with Web Audio |
+| `src/plays.js` | Adds one to the public play count on the live site |
 | `src/main.js` | Screens, input, animation and saved progress |
 | `android/` | A small Android app that shows the same web game |
 | `docs/` | Images for this page |

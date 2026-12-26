@@ -145,6 +145,7 @@
     G.tipH = tip.classList.contains('hidden') ? 0 : tip.offsetHeight + 12;
     resize();
     hud();
+    window.countPlay();
   }
   const startLevel = (n) => begin(R.newLevel(n));
   const startEndless = () => begin(R.newEndless((Date.now() ^ (Math.random() * 1e9)) >>> 0));

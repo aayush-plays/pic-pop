@@ -1,18 +1,18 @@
 <p align="center">
-  <a href="https://aayush-plays.github.io/pic-pop/"><img src="docs/banner.png" alt="Pic Pop: rebuild the pictures, pop them all" width="100%"></a>
+  <a href="https://opengamehub.github.io/pic-pop/"><img src="docs/banner.png" alt="Pic Pop: rebuild the pictures, pop them all" width="100%"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/aayush-plays/pic-pop/releases/latest"><img src="https://img.shields.io/github/v/release/aayush-plays/pic-pop?label=release&color=ff4fa3" alt="Latest release"></a>
-  <a href="https://github.com/aayush-plays/pic-pop/actions/workflows/web.yml"><img src="https://github.com/aayush-plays/pic-pop/actions/workflows/web.yml/badge.svg?branch=main" alt="Web build status"></a>
-  <a href="https://github.com/aayush-plays/pic-pop/actions/workflows/android.yml"><img src="https://github.com/aayush-plays/pic-pop/actions/workflows/android.yml/badge.svg?branch=main" alt="Android build status"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/github/license/aayush-plays/pic-pop?color=5aa9ff" alt="MIT license"></a>
+  <a href="https://github.com/opengamehub/pic-pop/releases/latest"><img src="https://img.shields.io/github/v/release/opengamehub/pic-pop?label=release&color=ff4fa3" alt="Latest release"></a>
+  <a href="https://github.com/opengamehub/pic-pop/actions/workflows/web.yml"><img src="https://github.com/opengamehub/pic-pop/actions/workflows/web.yml/badge.svg?branch=main" alt="Web build status"></a>
+  <a href="https://github.com/opengamehub/pic-pop/actions/workflows/android.yml"><img src="https://github.com/opengamehub/pic-pop/actions/workflows/android.yml/badge.svg?branch=main" alt="Android build status"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/github/license/opengamehub/pic-pop?color=5aa9ff" alt="MIT license"></a>
 </p>
 
 <h3 align="center">
-  <a href="https://aayush-plays.github.io/pic-pop/">Play in your browser</a>
+  <a href="https://opengamehub.github.io/pic-pop/">Play in your browser</a>
   &nbsp;·&nbsp;
-  <a href="https://github.com/aayush-plays/pic-pop/releases/latest/download/pic-pop.apk">Download for Android</a>
+  <a href="https://github.com/opengamehub/pic-pop/releases/latest/download/pic-pop.apk">Download for Android</a>
 </h3>
 
 # Pic Pop
@@ -82,7 +82,7 @@ The first build creates your own signing key. Android refuses to install your bu
 
 ## Contribute
 
-Read the [contributing guide](https://github.com/aayush-plays/.github/blob/main/CONTRIBUTING.md). If you use an AI coding agent, it will find its instructions in `AGENTS.md`.
+Read the [contributing guide](https://github.com/opengamehub/.github/blob/main/CONTRIBUTING.md). If you use an AI coding agent, it will find its instructions in `AGENTS.md`.
 
 ## Release a new version
 
